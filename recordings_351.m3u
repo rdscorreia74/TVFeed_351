@@ -1,22 +1,20 @@
 #EXTM3U
-#EXTINF:0 media="true" group-title="fake_version_1.1.18",fake_version_1.1.18 - fake_version_1.1.18
-http://localhost/fake.mp4
 #EXTINF:0 media="true" group-title="Odisseia",Odisseia - S01E01
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/odisseia/p1039_2_202102235564.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
+https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p1039/p1039_2_202102235564.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
 #EXTINF:0 media="true" group-title="Odisseia",Odisseia - S01E02
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/odisseia/p1039_2_202102235567.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
+https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p1039/p1039_2_202102235567.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
 #EXTINF:0 media="true" group-title="Odisseia",Odisseia - S01E03
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/odisseia/p1039_3_202102235568.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
+https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p1039/p1039_3_202102235568.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
 #EXTINF:0 media="true" group-title="Odisseia",Odisseia - S01E04
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/odisseia/p1039_3_202102235569.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
+https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p1039/p1039_3_202102235569.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
 #EXTINF:0 media="true" group-title="Odisseia",Odisseia - S01E05
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/odisseia/p1039_2_202102235570.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
+https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p1039/p1039_2_202102235570.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
 #EXTINF:0 media="true" group-title="Odisseia",Odisseia - S01E06
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/odisseia/p1039_2_202102235571.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
+https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p1039/p1039_2_202102235571.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
 #EXTINF:0 media="true" group-title="Odisseia",Odisseia - S01E07
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/odisseia/p1039_2_202102235572.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
+https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p1039/p1039_2_202102235572.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
 #EXTINF:0 media="true" group-title="Odisseia",Odisseia - S01E08
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/odisseia/p1039_2_202102235573.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
+https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p1039/p1039_2_202102235573.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
 #EXTINF:0 media="true" group-title="1986",1986 - S01E01
 https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p4460/p4460_1_20241201153127e001t5960d.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
 #EXTINF:0 media="true" group-title="1986",1986 - S01E02
@@ -158,38 +156,38 @@ https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p1004/p1004_1_202609112
 #EXTINF:0 media="true" group-title="Os Contemporaneos",Os Contemporaneos - S03E12
 https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p1004/p1004_1_2026091122287.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
 #EXTINF:0 media="true" group-title="Ruido",Ruido - S01E01
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/ruido/p14914_1_20250507001006e001t2809d.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
+https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p14914/p14914_1_20250507001006e001t2809d.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
 #EXTINF:0 media="true" group-title="Ruido",Ruido - S01E02
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/ruido/p14914_1_20250514161006e002t1665d.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
+https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p14914/p14914_1_20250514161006e002t1665d.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
 #EXTINF:0 media="true" group-title="Ruido",Ruido - S01E03
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/ruido/p14914_3_20250521200642e003t0950d.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
+https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p14914/p14914_3_20250521200642e003t0950d.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
 #EXTINF:0 media="true" group-title="Ruido",Ruido - S01E04
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/ruido/p14914_1_20250528161005e004t7274d.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
+https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p14914/p14914_1_20250528161005e004t7274d.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
 #EXTINF:0 media="true" group-title="Ruido",Ruido - S01E05
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/ruido/p14914_1_20250604001004e005t5778d.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
+https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p14914/p14914_1_20250604001004e005t5778d.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
 #EXTINF:0 media="true" group-title="Ruido",Ruido - S01E06
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/ruido/p14914_1_20250611161004e006t2809d.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
+https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p14914/p14914_1_20250611161004e006t2809d.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
 #EXTINF:0 media="true" group-title="Ruido",Ruido - S01E07
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/ruido/p14914_1_20250618161004e007t7921d.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
+https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p14914/p14914_1_20250618161004e007t7921d.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
 #EXTINF:0 media="true" group-title="Ruido",Ruido - S01E08
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/ruido/p14914_1_20250625161005e008t1418d.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
+https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p14914/p14914_1_20250625161005e008t1418d.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
 #EXTINF:0 media="true" group-title="Ruido",Ruido - S02E01
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/ruido/p17247_1_20261006161005e001t1085d.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
+https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p17247/p17247_1_20261006161005e001t1085d.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
 #EXTINF:0 media="true" group-title="Ruido",Ruido - S02E02
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/ruido/p17247_1_20261013161005e002t5620d.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
+https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p17247/p17247_1_20261013161005e002t5620d.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
 #EXTINF:0 media="true" group-title="Ruido",Ruido - S02E03
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/ruido/p17247_1_20261020161006e003t5234d.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
+https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p17247/p17247_1_20261020161006e003t5234d.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
 #EXTINF:0 media="true" group-title="Ruido",Ruido - S02E04
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/ruido/p17247_1_20261027161005e004t9890d.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
+https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p17247/p17247_1_20261027161005e004t9890d.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
 #EXTINF:0 media="true" group-title="Ruido",Ruido - S02E05
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/ruido/p17247_1_20261103172005e005t6279d.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
+https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p17247/p17247_1_20261103172005e005t6279d.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
 #EXTINF:0 media="true" group-title="Ruido",Ruido - S02E06
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/ruido/p17247_1_20261110161005e006t8713d.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
+https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p17247/p17247_1_20261110161005e006t8713d.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
 #EXTINF:0 media="true" group-title="Ruido",Ruido - S02E07
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/ruido/p17247_1_20261117161005e007t7389d.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
+https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p17247/p17247_1_20261117161005e007t7389d.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
 #EXTINF:0 media="true" group-title="Ruido",Ruido - S02E08
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/ruido/p17247_1_20261124161006e008t4384d.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
+https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p17247/p17247_1_20261124161006e008t4384d.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
 #EXTINF:0 media="true" group-title="Ruido",Ruido - S02E09
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/ruido/p17247_2_20261201181343e009t3992d.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
+https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p17247/p17247_2_20261201181343e009t3992d.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
 #EXTINF:0 media="true" group-title="Ruido",Ruido - S02E10
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/ruido/p17247_1_20261208161008e010t3124d.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
+https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p17247/p17247_1_20261208161008e010t3124d.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
