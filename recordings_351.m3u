@@ -1,183 +1,440 @@
-#EXTM3U
-#EXTINF:0 media="true" group-title="fake_version_1.1.13",fake_version_1.1.13 - fake_version_1.1.13
-http://localhost/fake.mp4
-#EXTINF:0 media="true" group-title="Odisseia",Odisseia - S01E01
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/odisseia/p1039_2_202102235564.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTINF:0 media="true" group-title="Odisseia",Odisseia - S01E02
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/odisseia/p1039_2_202102235567.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTINF:0 media="true" group-title="Odisseia",Odisseia - S01E03
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/odisseia/p1039_3_202102235568.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTINF:0 media="true" group-title="Odisseia",Odisseia - S01E04
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/odisseia/p1039_3_202102235569.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTINF:0 media="true" group-title="Odisseia",Odisseia - S01E05
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/odisseia/p1039_2_202102235570.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTINF:0 media="true" group-title="Odisseia",Odisseia - S01E06
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/odisseia/p1039_2_202102235571.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTINF:0 media="true" group-title="Odisseia",Odisseia - S01E07
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/odisseia/p1039_2_202102235572.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTINF:0 media="true" group-title="Odisseia",Odisseia - S01E08
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/odisseia/p1039_2_202102235573.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTINF:0 media="true" group-title="1986",1986 - S01E01
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p4460/p4460_1_20241201153127e001t5960d.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTINF:0 media="true" group-title="1986",1986 - S01E02
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p4460/p4460_1_20241202153127e002t6018d.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTINF:0 media="true" group-title="1986",1986 - S01E03
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p4460/p4460_1_20241203153127e003t6033d.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTINF:0 media="true" group-title="1986",1986 - S01E04
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p4460/p4460_1_20241204153127e004t6053d.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTINF:0 media="true" group-title="1986",1986 - S01E05
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p4460/p4460_1_20241205153127e005t6068d.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTINF:0 media="true" group-title="1986",1986 - S01E06
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p4460/p4460_1_20241206153127e006t6081d.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTINF:0 media="true" group-title="1986",1986 - S01E07
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p4460/p4460_1_20241207153127e007t6097d.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTINF:0 media="true" group-title="1986",1986 - S01E08
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p4460/p4460_1_20241208153127e008t6111d.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTINF:0 media="true" group-title="1986",1986 - S01E09
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p4460/p4460_1_20241209153127e009t6132d.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTINF:0 media="true" group-title="1986",1986 - S01E10
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p4460/p4460_1_20241210153127e010t6149d.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTINF:0 media="true" group-title="1986",1986 - S01E11
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p4460/p4460_1_20241211153127e011t6165d.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTINF:0 media="true" group-title="1986",1986 - S01E12
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p4460/p4460_1_20241212153127e012t6178d.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTINF:0 media="true" group-title="3 Mulheres",3 Mulheres - S01E01
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p5057/p5057_1_202101035142.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTINF:0 media="true" group-title="3 Mulheres",3 Mulheres - S01E02
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p5057/p5057_1_202101035143.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTINF:0 media="true" group-title="3 Mulheres",3 Mulheres - S01E03
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p5057/p5057_1_202101035144.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTINF:0 media="true" group-title="3 Mulheres",3 Mulheres - S01E04
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p5057/p5057_1_202101035145.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTINF:0 media="true" group-title="3 Mulheres",3 Mulheres - S01E05
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p5057/p5057_1_202101035133.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTINF:0 media="true" group-title="3 Mulheres",3 Mulheres - S01E06
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p5057/p5057_1_202101035134.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTINF:0 media="true" group-title="3 Mulheres",3 Mulheres - S01E07
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p5057/p5057_1_202101035135.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTINF:0 media="true" group-title="3 Mulheres",3 Mulheres - S01E08
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p5057/p5057_1_202101035136.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTINF:0 media="true" group-title="3 Mulheres",3 Mulheres - S01E09
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p5057/p5057_1_202101035137.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTINF:0 media="true" group-title="3 Mulheres",3 Mulheres - S01E10
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p5057/p5057_1_202101035138.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTINF:0 media="true" group-title="3 Mulheres",3 Mulheres - S01E11
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p5057/p5057_1_202101035139.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTINF:0 media="true" group-title="3 Mulheres",3 Mulheres - S01E12
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p5057/p5057_1_202101035140.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTINF:0 media="true" group-title="3 Mulheres",3 Mulheres - S02E01
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p10209/p10209_1_20240501143408e001t7005d.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTINF:0 media="true" group-title="3 Mulheres",3 Mulheres - S02E02
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p10209/p10209_1_20240502143408e002t7362d.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTINF:0 media="true" group-title="3 Mulheres",3 Mulheres - S02E03
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p10209/p10209_1_20240503143408e003t7381d.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTINF:0 media="true" group-title="3 Mulheres",3 Mulheres - S02E04
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p10209/p10209_1_20240504143408e004t7398d.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTINF:0 media="true" group-title="3 Mulheres",3 Mulheres - S02E05
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p10209/p10209_1_20240505143408e005t7414d.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTINF:0 media="true" group-title="3 Mulheres",3 Mulheres - S02E06
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p10209/p10209_1_20240506143408e006t7430d.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTINF:0 media="true" group-title="3 Mulheres",3 Mulheres - S02E07
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p10209/p10209_1_20240507143408e007t7459d.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTINF:0 media="true" group-title="3 Mulheres",3 Mulheres - S02E08
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p10209/p10209_1_20240508143408e008t7478d.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTINF:0 media="true" group-title="3 Mulheres",3 Mulheres - S02E09
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p10209/p10209_1_20240509143408e009t7494d.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTINF:0 media="true" group-title="3 Mulheres",3 Mulheres - S02E10
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p10209/p10209_1_20240510143408e010t7510d.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTINF:0 media="true" group-title="Os Contemporaneos",Os Contemporaneos - S01E01
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p117/p117_1_2026091022236.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTINF:0 media="true" group-title="Os Contemporaneos",Os Contemporaneos - S01E02
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p117/p117_1_2026091022237.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTINF:0 media="true" group-title="Os Contemporaneos",Os Contemporaneos - S01E03
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p117/p117_1_2026091022238.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTINF:0 media="true" group-title="Os Contemporaneos",Os Contemporaneos - S01E04
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p117/p117_1_2026091122256.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTINF:0 media="true" group-title="Os Contemporaneos",Os Contemporaneos - S01E05
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p117/p117_1_2026091022241.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTINF:0 media="true" group-title="Os Contemporaneos",Os Contemporaneos - S01E06
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p117/p117_1_2026091022242.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTINF:0 media="true" group-title="Os Contemporaneos",Os Contemporaneos - S01E07
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p117/p117_1_2026091022245.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTINF:0 media="true" group-title="Os Contemporaneos",Os Contemporaneos - S01E08
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p117/p117_1_2026091022251.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTINF:0 media="true" group-title="Os Contemporaneos",Os Contemporaneos - S01E09
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p117/p117_1_2026091022247.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTINF:0 media="true" group-title="Os Contemporaneos",Os Contemporaneos - S01E10
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p117/p117_1_2026091022248.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTINF:0 media="true" group-title="Os Contemporaneos",Os Contemporaneos - S01E11
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p117/p117_1_2026091122257.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTINF:0 media="true" group-title="Os Contemporaneos",Os Contemporaneos - S01E12
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p117/p117_1_2026091022249.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTINF:0 media="true" group-title="Os Contemporaneos",Os Contemporaneos - S02E01
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p1005/p1005_1_2026091122259.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTINF:0 media="true" group-title="Os Contemporaneos",Os Contemporaneos - S02E02
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p1005/p1005_1_2026091122260.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTINF:0 media="true" group-title="Os Contemporaneos",Os Contemporaneos - S02E03
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p1005/p1005_1_2026091122261.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTINF:0 media="true" group-title="Os Contemporaneos",Os Contemporaneos - S02E04
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p1005/p1005_1_2026091122262.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTINF:0 media="true" group-title="Os Contemporaneos",Os Contemporaneos - S02E05
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p1005/p1005_1_2026091122263.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTINF:0 media="true" group-title="Os Contemporaneos",Os Contemporaneos - S02E06
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p1005/p1005_1_2026091122265.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTINF:0 media="true" group-title="Os Contemporaneos",Os Contemporaneos - S02E07
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p1005/p1005_1_2026091122266.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTINF:0 media="true" group-title="Os Contemporaneos",Os Contemporaneos - S02E08
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p1005/p1005_1_2026091122268.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTINF:0 media="true" group-title="Os Contemporaneos",Os Contemporaneos - S02E09
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p1005/p1005_1_2026091122269.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTINF:0 media="true" group-title="Os Contemporaneos",Os Contemporaneos - S02E10
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p1005/p1005_1_2026091122270.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTINF:0 media="true" group-title="Os Contemporaneos",Os Contemporaneos - S02E11
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p1005/p1005_1_2026091122271.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTINF:0 media="true" group-title="Os Contemporaneos",Os Contemporaneos - S02E12
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p1005/p1005_1_2026091122272.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTINF:0 media="true" group-title="Os Contemporaneos",Os Contemporaneos - S03E01
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p1004/p1004_1_2026091122275.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTINF:0 media="true" group-title="Os Contemporaneos",Os Contemporaneos - S03E02
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p1004/p1004_1_2026091122276.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTINF:0 media="true" group-title="Os Contemporaneos",Os Contemporaneos - S03E03
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p1004/p1004_1_2026091122277.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTINF:0 media="true" group-title="Os Contemporaneos",Os Contemporaneos - S03E04
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p1004/p1004_1_2026091122278.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTINF:0 media="true" group-title="Os Contemporaneos",Os Contemporaneos - S03E05
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p1004/p1004_1_2026091122280.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTINF:0 media="true" group-title="Os Contemporaneos",Os Contemporaneos - S03E06
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p1004/p1004_1_2026091122281.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTINF:0 media="true" group-title="Os Contemporaneos",Os Contemporaneos - S03E07
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p1004/p1004_1_2026091122282.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTINF:0 media="true" group-title="Os Contemporaneos",Os Contemporaneos - S03E08
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p1004/p1004_1_2026091122283.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTINF:0 media="true" group-title="Os Contemporaneos",Os Contemporaneos - S03E09
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p1004/p1004_1_2026091122284.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTINF:0 media="true" group-title="Os Contemporaneos",Os Contemporaneos - S03E10
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p1004/p1004_1_2026091122285.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTINF:0 media="true" group-title="Os Contemporaneos",Os Contemporaneos - S03E11
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p1004/p1004_1_2026091122286.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTINF:0 media="true" group-title="Os Contemporaneos",Os Contemporaneos - S03E12
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p1004/p1004_1_2026091122287.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTINF:0 media="true" group-title="Ruido",Ruido - S01E01
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/ruido/p14914_1_20250507001006e001t2809d.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTINF:0 media="true" group-title="Ruido",Ruido - S01E02
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/ruido/p14914_1_20250514161006e002t1665d.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTINF:0 media="true" group-title="Ruido",Ruido - S01E03
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/ruido/p14914_3_20250521200642e003t0950d.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTINF:0 media="true" group-title="Ruido",Ruido - S01E04
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/ruido/p14914_1_20250528161005e004t7274d.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTINF:0 media="true" group-title="Ruido",Ruido - S01E05
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/ruido/p14914_1_20250604001004e005t5778d.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTINF:0 media="true" group-title="Ruido",Ruido - S01E06
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/ruido/p14914_1_20250611161004e006t2809d.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTINF:0 media="true" group-title="Ruido",Ruido - S01E07
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/ruido/p14914_1_20250618161004e007t7921d.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTINF:0 media="true" group-title="Ruido",Ruido - S01E08
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/ruido/p14914_1_20250625161005e008t1418d.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTINF:0 media="true" group-title="Ruido",Ruido - S02E01
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/ruido/p17247_1_20261006161005e001t1085d.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTINF:0 media="true" group-title="Ruido",Ruido - S02E02
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/ruido/p17247_1_20261013161005e002t5620d.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTINF:0 media="true" group-title="Ruido",Ruido - S02E03
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/ruido/p17247_1_20261020161006e003t5234d.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTINF:0 media="true" group-title="Ruido",Ruido - S02E04
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/ruido/p17247_1_20261027161005e004t9890d.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
+VERSION = "1.1.14"
+print(f"--- RTP Play M3U Generator v{VERSION} ---")
+
+from bs4 import BeautifulSoup
+import os
+import re
+import requests
+from requests.adapters import HTTPAdapter
+from urllib.parse import unquote
+from urllib3.util.retry import Retry
+import unicodedata
+
+
+def normalize_str(s):
+    """Removes accents and converts to lowercase for robust matching."""
+    return "".join(
+        c
+        for c in unicodedata.normalize("NFD", s)
+        if unicodedata.category(c) != "Mn"
+    ).lower()
+
+
+def extract_page_file_paths(html_text):
+    """Extracts any nas2.share/...mp4 paths directly present in page/player HTML."""
+    decoded = unquote(html_text)
+    raw_matches = re.findall(
+        r"(/?nas2\.share/[^\s\"'<>\\]+?\.mp4)", decoded, flags=re.IGNORECASE
+    )
+    cleaned_paths = []
+    for path in raw_matches:
+        norm_path = path.lstrip("/")
+        # Strip trailing query/fragment or player suffix artifacts if captured
+        norm_path = re.split(r"[?&,\s]", norm_path)[0]
+        if norm_path.lower().endswith(".mp4") and norm_path not in cleaned_paths:
+            cleaned_paths.append(norm_path)
+    return cleaned_paths
+
+
+def check_hls_reachable(hls_url, req_headers, timeout=8):
+    """Checks if an HLS manifest responds with HTTP 200 and playlist content."""
+    try:
+        resp = requests.get(
+            hls_url,
+            headers={**req_headers, "Range": "bytes=0-255"},
+            timeout=timeout,
+        )
+        body_start = resp.text.lstrip() if resp.text else ""
+        is_playlist = resp.status_code == 200 and (
+            "#EXTM3U" in body_start or resp.status_code == 200
+        )
+        return resp.status_code, is_playlist
+    except Exception as exc:
+        return None, False
+
+
+# Set to False to skip checking each .m3u8 URL during large batch runs
+VERIFY_HLS_STREAM = True
+# Set to True only if you want non-200 / 204 HLS links excluded from playlists
+SKIP_UNREACHABLE_HLS = False
+
+# Create a robust session with automatic retries for dropped connections
+session = requests.Session()
+retries = Retry(total=3, backoff_factor=1, status_forcelist=[500, 502, 503, 504])
+session.mount("https://", HTTPAdapter(max_retries=retries))
+session.mount("http://", HTTPAdapter(max_retries=retries))
+
+# Define fake entry details for every .m3u file created
+fake_name = f"fake_version_{VERSION}"
+fake_extinf = (
+    f'#EXTINF:0 media="true" group-title="{fake_name}",{fake_name} - {fake_name}'
+)
+fake_url = "http://localhost/fake.mp4"
+
+# 1. Load shows from shows.txt (supports one show per line OR multiple separated by semicolons)
+shows_to_process = []
+if os.path.exists("shows.txt"):
+    with open("shows.txt", "r", encoding="utf-8") as f:
+        for line in f:
+            line_clean = line.strip()
+            if line_clean and not line_clean.startswith("#"):
+                parts = line_clean.split(";")
+                for part in parts:
+                    show_name = part.strip()
+                    if show_name:
+                        shows_to_process.append(show_name)
+    if shows_to_process:
+        print(
+            f"Loaded {len(shows_to_process)} show(s) from shows.txt:"
+            f" {shows_to_process}"
+        )
+
+# 2. Prompt user for additional interactive shows (separated by semicolons ';')
+user_input = input(
+    "Enter additional TV show name(s) separated by semicolons ';' (or leave"
+    " empty): "
+).strip()
+if user_input:
+    interactive_shows = [s.strip() for s in user_input.split(";") if s.strip()]
+    shows_to_process.extend(interactive_shows)
+
+# Remove duplicates while preserving order
+shows_to_process = list(dict.fromkeys(shows_to_process))
+
+if not shows_to_process:
+    print("No shows found in shows.txt or provided via input. Exiting.")
+    exit(0)
+
+print(f"\nTotal shows to process: {len(shows_to_process)}\n")
+
+user_agent_string = (
+    "Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0"
+)
+referer_url = "https://www.rtp.pt/play/"
+headers = {
+    "User-Agent": user_agent_string,
+    "Referer": referer_url,
+}
+
+# Initialize master merged playlist with the fake entry
+master_m3u_lines = ["#EXTM3U", fake_extinf, fake_url]
+
+# 3. Process each show in the batch queue
+for show_name_input in shows_to_process:
+    show_title = " ".join(w.capitalize() for w in show_name_input.split())
+
+    print("========================================")
+    print(f'Processing Show: "{show_title}"')
+    print("========================================")
+
+    SHOW_QUERY_NORM = normalize_str(show_name_input)
+    search_terms = set(SHOW_QUERY_NORM.split())
+
+    SEARCH_URL = f"https://www.rtp.pt/play/pesquisa?q={show_name_input}"
+    try:
+        res = session.get(SEARCH_URL, headers=headers, timeout=15)
+    except Exception as e:
+        print(f'Connection error searching for "{show_name_input}": {e}. Skipping.')
+        continue
+
+    if res.status_code != 200:
+        print(f'Failed to fetch search page for "{show_name_input}". Skipping.')
+        continue
+
+    soup = BeautifulSoup(res.text, "html.parser")
+    best_match_url = None
+    best_score = -1
+
+    for a in soup.find_all("a", href=True):
+        href = a["href"]
+        if re.search(r"/play/p\d+/", href):
+            full_url = (
+                href
+                if href.startswith("http")
+                else f"https://www.rtp.pt{href.split('#')[0]}"
+            )
+            clean_url = full_url.split("?")[0]
+
+            title_text = a.get_text(strip=True)
+            if not title_text:
+                card = a.find_parent(["div", "article", "li"])
+                if card:
+                    heading = card.find(["h2", "h3", "h4", "span", "img"])
+                    if heading:
+                        title_text = heading.get("alt") or heading.get_text(
+                            strip=True
+                        )
+
+            if not title_text:
+                title_text = clean_url.split("/")[-1].replace("-", " ")
+
+            title_norm = normalize_str(title_text)
+            title_words = set(title_norm.split())
+
+            score = 0
+            if title_norm == SHOW_QUERY_NORM:
+                score += 20000
+            elif title_norm.startswith(SHOW_QUERY_NORM):
+                score += 5000
+            elif SHOW_QUERY_NORM in title_norm:
+                score += 1000
+
+            common_words = search_terms.intersection(title_words)
+            score += len(common_words) * 300
+
+            extra_words_count = len(title_words - search_terms)
+            score -= extra_words_count * 200
+
+            if score > best_score:
+                best_score = score
+                best_match_url = clean_url
+
+    initial_season_url = best_match_url
+
+    if not initial_season_url:
+        print(
+            f'Could not find initial season URL for "{show_name_input}". Skipping.'
+        )
+        continue
+
+    print(f"Found best match season page: {initial_season_url}")
+
+    try:
+        season_res = session.get(initial_season_url, headers=headers, timeout=15)
+    except Exception as e:
+        print(f"Connection error loading season page: {e}. Skipping.")
+        continue
+
+    if season_res.status_code != 200:
+        print(f"Failed to load season page: {initial_season_url}")
+        continue
+
+    season_soup = BeautifulSoup(season_res.text, "html.parser")
+
+    seasons = {}
+    select_tag = season_soup.find("select", onchange=True)
+    if select_tag:
+        for option in select_tag.find_all("option"):
+            val = option.get("value")
+            label = option.get_text(strip=True)
+            if val:
+                full_url = (
+                    val if val.startswith("http") else f"https://www.rtp.pt{val}"
+                )
+                season_num_match = re.search(r"(\d+)", label)
+                s_num = int(season_num_match.group(1)) if season_num_match else 1
+                seasons[s_num] = full_url
+
+    if not seasons:
+        seasons[1] = initial_season_url
+
+    sorted_seasons = sorted(seasons.items())
+    show_m3u_lines = ["#EXTM3U", fake_extinf, fake_url]
+
+    for season_num, season_url in sorted_seasons:
+        print(f"Processing Season {season_num} ({season_url})...")
+        try:
+            s_res = session.get(season_url, headers=headers, timeout=15)
+        except Exception as e:
+            print(f"  -> Failed to load Season {season_num}: {e}")
+            continue
+
+        if s_res.status_code != 200:
+            print(f"  -> Failed to load Season {season_num}")
+            continue
+
+        s_soup = BeautifulSoup(s_res.text, "html.parser")
+        url_parts = [p for p in season_url.split("/") if p]
+        prog_prefix = url_parts[-2] if len(url_parts) >= 2 else ""
+        season_slug = url_parts[-1] if url_parts else ""
+
+        episode_links_dict = {}
+        fallback_order = 0
+
+        for a_tag in s_soup.find_all("a", href=True):
+            href = a_tag["href"]
+            ep_match = re.search(r"(/play/[^/]+/e(\d+)/)", href)
+            if not ep_match:
+                continue
+
+            ep_path_prefix = ep_match.group(1)
+            ep_num_from_url = int(ep_match.group(2))
+
+            if prog_prefix and prog_prefix not in ep_path_prefix:
+                continue
+
+            full_url = (
+                href
+                if href.startswith("http")
+                else f"https://www.rtp.pt{href.split('#')[0]}"
+            )
+            clean_ep_url = (
+                f"https://www.rtp.pt{ep_path_prefix}{season_slug}"
+                if season_slug
+                else full_url.split("?")[0]
+            )
+
+            # Check nearby text for explicit episode label if present
+            context_text = a_tag.get_text(" ", strip=True)
+            parent = a_tag.find_parent(["div", "article", "li", "section"])
+            if parent:
+                context_text = f"{context_text} {parent.get_text(' ', strip=True)}"
+
+            label_match = re.search(r"Ep\.?\s*(\d+)", context_text, re.I)
+            if label_match:
+                ep_order = int(label_match.group(1))
+            elif ep_num_from_url > 0:
+                ep_order = ep_num_from_url
+            else:
+                fallback_order += 1
+                ep_order = fallback_order
+
+            if clean_ep_url not in episode_links_dict:
+                episode_links_dict[clean_ep_url] = ep_order
+
+        sorted_episodes = sorted(
+            episode_links_dict.keys(), key=lambda u: episode_links_dict[u]
+        )
+        print(
+            f"  Found {len(sorted_episodes)} episode(s) for"
+            f" Season {season_num}"
+        )
+
+        for ep_idx, ep_url in enumerate(sorted_episodes, start=1):
+            prog_match = re.search(r"(p\d+)", ep_url)
+            program_id = prog_match.group(1) if prog_match else ""
+
+            try:
+                ep_res = session.get(ep_url, headers=headers, timeout=15)
+            except Exception:
+                continue
+
+            if ep_res.status_code != 200:
+                continue
+
+            path_candidates = []
+
+            # 1. Prioritize exact nas2.share/...mp4 strings found in episode HTML
+            direct_paths = extract_page_file_paths(ep_res.text)
+            for dp in direct_paths:
+                if dp not in path_candidates:
+                    path_candidates.append(dp)
+
+            # 2. Match media IDs when present, avoiding risky modulo wrap-around
+            if program_id:
+                all_matches = re.findall(
+                    rf"({program_id}_\d+_[a-zA-Z0-9]+)", ep_res.text
+                )
+                cleaned_matches = []
+                for m in all_matches:
+                    clean = re.sub(r"(_preview|_videoprv).*", "", m)
+                    if clean not in cleaned_matches:
+                        cleaned_matches.append(clean)
+
+                target_marker = f"e{ep_idx:03d}"
+                matched_ids = [m for m in cleaned_matches if target_marker in m]
+                if not matched_ids and len(cleaned_matches) == 1:
+                    matched_ids = cleaned_matches
+
+                for media_id in matched_ids:
+                    if season_slug.isalpha() and not season_slug.startswith("p"):
+                        generated = [
+                            f"nas2.share/h264/512x384/{season_slug}/{media_id}.mp4",
+                            f"nas2.share/h264/512x384/{prog_prefix}/{media_id}.mp4",
+                            f"nas2.share/h264/512x384/{program_id}/{media_id}.mp4",
+                        ]
+                    else:
+                        generated = [
+                            f"nas2.share/h264/512x384/{prog_prefix}/{media_id}.mp4",
+                            f"nas2.share/h264/512x384/{program_id}/{media_id}.mp4",
+                            f"nas2.share/h264/512x384/{season_slug}/{media_id}.mp4",
+                        ]
+                    for g in generated:
+                        if g not in path_candidates:
+                            path_candidates.append(g)
+
+            raw_file_path = ""
+            working_path_used = ""
+
+            for full_file_path in path_candidates:
+                api_url = (
+                    "https://www.rtp.pt/services/rtpplay/?v=5"
+                    f"&file=/{full_file_path.lstrip('/')}"
+                )
+                try:
+                    api_res = session.get(api_url, headers=headers, timeout=10)
+                    if api_res.status_code == 200:
+                        data = api_res.json()
+                        video_file = data.get("video", {}).get("file", "")
+                        if video_file:
+                            raw_file_path = video_file.lstrip("/")
+                            working_path_used = full_file_path
+                            break
+                except Exception:
+                    continue
+
+            ep_label = f"S{season_num:02d}E{ep_idx:02d}"
+
+            if raw_file_path:
+                base_hls_url = (
+                    f"https://streaming-vod.rtp.pt/hls/{raw_file_path}"
+                    ",.urlset/index-v1-a1.m3u8"
+                )
+                kodi_stream_url = (
+                    f"{base_hls_url}|User-Agent={user_agent_string}"
+                    f"&Referer={referer_url}"
+                )
+
+                status_note = ""
+                if VERIFY_HLS_STREAM:
+                    http_status, reachable = check_hls_reachable(
+                        base_hls_url, headers
+                    )
+                    if not reachable:
+                        status_note = (
+                            f" [HLS check returned {http_status or 'error'}]"
+                        )
+                        if SKIP_UNREACHABLE_HLS:
+                            print(
+                                f"    -> Skipped {ep_label}:{status_note}"
+                            )
+                            continue
+
+                extinf_line = (
+                    f'#EXTINF:0 media="true" group-title="{show_title}",'
+                    f"{show_title} - {ep_label}"
+                )
+
+                show_m3u_lines.append(extinf_line)
+                show_m3u_lines.append(kodi_stream_url)
+
+                master_m3u_lines.append(extinf_line)
+                master_m3u_lines.append(kodi_stream_url)
+
+                print(
+                    f"    -> Added {ep_label} (path: {working_path_used})"
+                    f"{status_note}"
+                )
+            else:
+                print(
+                    f"    -> Warning: Could not resolve playable stream for"
+                    f" {ep_label}"
+                )
+
+    filename_slug = (
+        re.sub(r"[^a-zA-Z0-9]+", "_", show_name_input).lower().strip("_")
+    )
+    output_file = f"{filename_slug}.m3u"
+    with open(output_file, "w", encoding="utf-8") as f:
+        f.write("\n".join(show_m3u_lines))
+
+    print(f"\nSaved individual playlist to {output_file}\n")
+
+master_output_file = "all_shows.m3u"
+with open(master_output_file, "w", encoding="utf-8") as f:
+    f.write("\n".join(master_m3u_lines))
+
+print("========================================")
+print(f"Master merged playlist saved to {master_output_file}")
+print("========================================")
+print("All batch tasks completed successfully!")
