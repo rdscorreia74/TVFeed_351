@@ -1,5 +1,5 @@
 #EXTM3U
-#EXTINF:0 media="true" group-title="fake_version_1.1.24",fake_version_1.1.24 - fake_version_1.1.24
+#EXTINF:0 media="true" group-title="fake_version_1.1.25",fake_version_1.1.25 - fake_version_1.1.25
 http://localhost/fake.mp4
 #EXTINF:0 media="true" group-title="Odisseia",Odisseia - S01E01
 https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/odisseia/p1039_2_202102235564.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
@@ -66,25 +66,25 @@ https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p5057/p5057_1_202101035
 #EXTINF:0 media="true" group-title="3 Mulheres",3 Mulheres - S01E12
 https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p5057/p5057_1_202101035140.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
 #EXTINF:0 media="true" group-title="3 Mulheres",3 Mulheres - S02E01
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p10209/p10209_1_20240501143408e001t7005d.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
+https://streaming-vod.rtp.pt/hls/nas2.share/pt/h264/512x384/p10209/p10209_1_20240501143408e001t7005d.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
 #EXTINF:0 media="true" group-title="3 Mulheres",3 Mulheres - S02E02
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p10209/p10209_1_20240502143408e002t7362d.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
+https://streaming-vod.rtp.pt/hls/nas2.share/pt/h264/512x384/p10209/p10209_1_20240502143408e002t7362d.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
 #EXTINF:0 media="true" group-title="3 Mulheres",3 Mulheres - S02E03
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p10209/p10209_1_20240503143408e003t7381d.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
+https://streaming-vod.rtp.pt/hls/nas2.share/pt/h264/512x384/p10209/p10209_1_20240503143408e003t7381d.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
 #EXTINF:0 media="true" group-title="3 Mulheres",3 Mulheres - S02E04
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p10209/p10209_1_20240504143408e004t7398d.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
+https://streaming-vod.rtp.pt/hls/nas2.share/pt/h264/512x384/p10209/p10209_1_20240504143408e004t7398d.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
 #EXTINF:0 media="true" group-title="3 Mulheres",3 Mulheres - S02E05
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p10209/p10209_1_20240505143408e005t7414d.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
+https://streaming-vod.rtp.pt/hls/nas2.share/pt/h264/512x384/p10209/p10209_1_20240505143408e005t7414d.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
 #EXTINF:0 media="true" group-title="3 Mulheres",3 Mulheres - S02E06
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p10209/p10209_1_20240506143408e006t7430d.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
+https://streaming-vod.rtp.pt/hls/nas2.share/pt/h264/512x384/p10209/p10209_1_20240506143408e006t7430d.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
 #EXTINF:0 media="true" group-title="3 Mulheres",3 Mulheres - S02E07
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p10209/p10209_1_20240507143408e007t7459d.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
+https://streaming-vod.rtp.pt/hls/nas2.share/pt/h264/512x384/p10209/p10209_1_20240507143408e007t7459d.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
 #EXTINF:0 media="true" group-title="3 Mulheres",3 Mulheres - S02E08
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p10209/p10209_1_20240508143408e008t7478d.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
+https://streaming-vod.rtp.pt/hls/nas2.share/pt/h264/512x384/p10209/p10209_1_20240508143408e008t7478d.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
 #EXTINF:0 media="true" group-title="3 Mulheres",3 Mulheres - S02E09
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p10209/p10209_1_20240509143408e009t7494d.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
+https://streaming-vod.rtp.pt/hls/nas2.share/pt/h264/512x384/p10209/p10209_1_20240509143408e009t7494d.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
 #EXTINF:0 media="true" group-title="3 Mulheres",3 Mulheres - S02E10
-https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/p10209/p10209_1_20240510143408e010t7510d.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
+https://streaming-vod.rtp.pt/hls/nas2.share/pt/h264/512x384/p10209/p10209_1_20240510143408e010t7510d.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
 #EXTINF:0 media="true" group-title="Os Contemporaneos",Os Contemporaneos - S01E01
 https://streaming-vod.rtp.pt/hls/nas2.share/h264/512x384/contemporaneos/p117_1_2026091022236.mp4,.urlset/index-v1-a1.m3u8|User-Agent=Mozilla/5.0 (X11; Linux x86_64; rv:158.0) Gecko/20100101 Firefox/158.0
 #EXTINF:0 media="true" group-title="Os Contemporaneos",Os Contemporaneos - S01E02
